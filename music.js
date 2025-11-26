@@ -13,7 +13,7 @@ let songinfo=document.getElementById('detail');
 let songitem= Array.from(document.getElementsByClassName('songitems'));
 let song=[
     {
-        songname: "Maan meri jaan" ,filepath:"music/2.mp3", coverpath:"first.jfif"
+        songname: "Maan meri jaan" ,filepath:"music/2.mp3", coverpath:"cover/2.jpg"
     },
     {
         songname: "Kahani suno" ,filepath:"music/3.mp3", coverpath:"cover/3.jfif"
